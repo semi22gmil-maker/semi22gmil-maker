@@ -1,5 +1,7 @@
 👋 Hi, I'm Sami
 
+<p align="center"><img src="https://komarev.com/ghpvc/?username=semi22gmil-maker&color=0e75b6" alt="Profile views" /></p>
+
 ⚡ Electrical Engineer · 🛡️ Cybersecurity Engineer · 🌐 Network Engineer
 
 I build secure, automated, and resilient systems across Cybersecurity, Networking, Software Engineering, Databases, and Infrastructure.
