@@ -67,12 +67,18 @@ A growing bilingual collection of practical Linux, networking, and defensive-sec
 
 ## GitHub achievements
 
-The list below is refreshed automatically from the achievements visible on my public GitHub profile. It contains names only—no mock badges or manually claimed achievements.
+Official achievement artwork and names are synced automatically from my public GitHub profile. Only achievements actually visible there are shown; no mock badges or manually claimed achievements are added.
 
 <!-- GITHUB_ACHIEVEMENTS:START -->
-- **Pull Shark**
+<p align="center">
+<a href="https://github.com/semi22gmil-maker?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Achievement: Pull Shark" width="72" /></a>
+<a href="https://github.com/semi22gmil-maker?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="Achievement: YOLO" width="72" /></a>
+</p>
 
-_Synced from the achievements currently visible on the [public GitHub achievements page](https://github.com/semi22gmil-maker?tab=achievements) on 2026-12-11 02:20 UTC. Only achievements found on that page are listed._
+- **Pull Shark**
+- **YOLO**
+
+_Synced from the achievements currently visible on the [public GitHub achievements page](https://github.com/semi22gmil-maker?tab=achievements) on 2026-12-11 02:25 UTC. Only achievements found on that page are listed._
 <!-- GITHUB_ACHIEVEMENTS:END -->
 
 [Open the full achievements page](https://github.com/semi22gmil-maker?tab=achievements)
@@ -87,9 +93,9 @@ Live numeric data fetched from GitHub's public API. This is a text record rather
 | Public repositories | 9 |
 | Stars across public repositories | 3 |
 | Forks across public repositories | 0 |
-| Public merged pull requests authored by this account | 17 |
+| Public merged pull requests authored by this account | 18 |
 
-_Fetched from GitHub's public API on 2026-12-11 02:20 UTC. Counts can change as repositories and activity change._
+_Fetched from GitHub's public API on 2026-12-11 02:25 UTC. Counts can change as repositories and activity change._
 <!-- GITHUB_STATS:END -->
 
 ## Currently interested in

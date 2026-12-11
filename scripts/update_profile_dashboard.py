@@ -23,18 +23,19 @@ PROFILE_URL = f"https://github.com/{USERNAME}?tab=achievements"
 class AchievementParser(html.parser.HTMLParser):
     def __init__(self) -> None:
         super().__init__()
-        self.names: set[str] = set()
+        self.achievements: dict[str, str] = {}
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag != "img":
             return
         values = dict(attrs)
         alt = values.get("alt") or ""
+        src = values.get("src") or ""
         prefix = "Achievement:"
-        if alt.startswith(prefix):
+        if alt.startswith(prefix) and src:
             name = alt[len(prefix) :].strip()
             if name:
-                self.names.add(name)
+                self.achievements[name] = urllib.parse.urljoin(PROFILE_URL, src)
 
 
 def get(url: str, *, github_api: bool = False) -> bytes:
@@ -73,13 +74,13 @@ def fetch_stats() -> tuple[int, int, int, int]:
     return public_count, stars, forks, merged_prs
 
 
-def fetch_achievements() -> list[str]:
+def fetch_achievements() -> list[tuple[str, str]]:
     page = get(PROFILE_URL).decode("utf-8", errors="replace")
     parser = AchievementParser()
     parser.feed(page)
-    if not parser.names:
+    if not parser.achievements:
         raise RuntimeError("No achievement entries found on the public profile page; leaving README unchanged")
-    return sorted(parser.names, key=str.casefold)
+    return sorted(parser.achievements.items(), key=lambda item: item[0].casefold())
 
 
 def replace_block(text: str, name: str, body: str) -> str:
@@ -111,11 +112,18 @@ def main() -> int:
             f"_Fetched from GitHub's public API on {updated_at}. Counts can change as repositories and activity change._",
         ]
     )
+    image_links = "\n".join(
+        f'<a href="{html.escape(PROFILE_URL, quote=True)}"><img src="{html.escape(src, quote=True)}" alt="Achievement: {html.escape(name, quote=True)}" width="72" /></a>'
+        for name, src in achievements
+    )
+    achievement_names = "\n".join(f"- **{name}**" for name, _ in achievements)
     achievement_body = "\n".join(
         [
-            f"- **{name}**" for name in achievements
-        ]
-        + [
+            '<p align="center">',
+            image_links,
+            "</p>",
+            "",
+            achievement_names,
             "",
             f"_Synced from the achievements currently visible on the [public GitHub achievements page]({PROFILE_URL}) on {updated_at}. Only achievements found on that page are listed._",
         ]
@@ -129,7 +137,7 @@ def main() -> int:
         print("README dashboard refreshed.")
     else:
         print("README dashboard is already current.")
-    print(f"Achievements found: {', '.join(achievements)}")
+    print(f"Achievements found: {', '.join(name for name, _ in achievements)}")
     print(f"Public metrics: repositories={repo_count}, stars={stars}, forks={forks}, merged PRs={merged_prs}")
     return 0
 
