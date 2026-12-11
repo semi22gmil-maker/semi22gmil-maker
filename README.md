@@ -194,6 +194,16 @@ Stack: "Python" · "FastAPI" · "React" · "TypeScript" · "PostgreSQL" · "Redi
 
 ---
 
+<p align="center">
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=semi22gmil-maker&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Stats" />
+</p>
+
+<p align="center">Thanks for visiting! ⭐ Star my repos if you find them useful.</p>
+
 <p align="center">🛡️ Secure by Design · ⚙️ Automated by Default · 🤖 Intelligent by Workflow
 
 </p>
