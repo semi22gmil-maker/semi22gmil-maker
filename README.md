@@ -178,20 +178,33 @@ Stack: "Python" · "FastAPI" · "React" · "TypeScript" · "PostgreSQL" · "Redi
   </a>
 </p>
 
-> 🏆 **Pull Shark** — Merged pull requests (Default tier, working toward Bronze at 16 merged PRs)
+> 🏆 **Pull Shark Bronze** — 16 merged pull requests (next: Silver at 128)
 > ⚡ **YOLO** — Merged PR without review
 > ⚡ **Quickdraw** — Closed issue/PR within 5 minutes
+> 🤝 **Pair Extraordinaire** — Co-authored merged PR
+> 💖 **Public Sponsor** — [Sponsoring open source](https://github.com/sponsors/czlonkowski) (in progress — see [guide](docs/SPONSOR_GUIDE.md))
 
 ---
 
 🏅 Profile Badges
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pull%20Shark-Default-blue?style=for-the-badge" alt="Pull Shark" />
+  <img src="https://img.shields.io/badge/Pull%20Shark-Bronze-orange?style=for-the-badge" alt="Pull Shark Bronze" />
   <img src="https://img.shields.io/badge/YOLO-Earned-green?style=for-the-badge" alt="YOLO" />
   <img src="https://img.shields.io/badge/Quickdraw-Earned-green?style=for-the-badge" alt="Quickdraw" />
   <img src="https://img.shields.io/badge/Pair%20Extraordinaire-Earned-green?style=for-the-badge" alt="Pair Extraordinaire" />
+  <img src="https://img.shields.io/badge/Public%20Sponsor-In%20Progress-yellow?style=for-the-badge" alt="Public Sponsor" />
 </p>
+
+---
+
+💖 **Support Open Source**
+
+I believe in supporting the tools I use. Proudly sponsoring:
+- [czlonkowski](https://github.com/sponsors/czlonkowski) — maintainer of [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) (n8n workflow automation for AI)
+- [Flutter-Bounty-Hunters](https://github.com/sponsors/Flutter-Bounty-Hunters) — Flutter/Dart open source
+
+> Want the **Public Sponsor** badge too? Sponsor any developer via [GitHub Sponsors](https://github.com/sponsors) — even $1/month counts! See my [guide](docs/SPONSOR_GUIDE.md).
 
 ---
 
