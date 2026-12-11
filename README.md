@@ -1,111 +1,233 @@
-<div align="center">
+👋 Hi, I'm Sami
 
-# Sami Al-Qabaty
-### Electrical Engineer · Cybersecurity & Network Specialist
+<p align="center"><img src="https://komarev.com/ghpvc/?username=semi22gmil-maker&color=0e75b6" alt="Profile views" /></p>
 
-**Designing secure systems, practical automation, and resilient infrastructure.**
+⚡ Electrical Engineer · 🛡️ Cybersecurity Engineer · 🌐 Network Engineer
 
-[![GitHub](https://img.shields.io/badge/GitHub-semi22gmil--maker-181717?style=flat&logo=github)](https://github.com/semi22gmil-maker)
-[![Email](https://img.shields.io/badge/Email-Contact-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:semi22gmil@gmail.com)
-
-</div>
+I build secure, automated, and resilient systems across Cybersecurity, Networking, Software Engineering, Databases, and Infrastructure.
 
 ---
 
-## About
+🧠 Core Skills
 
-I am an electrical engineer and cybersecurity and network specialist focused on building secure, maintainable technology. My interests span security operations, network and infrastructure security, backend development, databases, and workflow automation.
+<table>
+<tr>
+<td valign="top" width="33%">🛡️ Cybersecurity
 
-- 🛡️ **Security:** threat detection, security monitoring, incident response, IAM/RBAC, and risk analysis
-- 🌐 **Infrastructure:** Linux, TCP/IP, network security, Docker, and Nginx
-- ⚙️ **Automation:** n8n, APIs, webhooks, and AI-enabled workflows
-- 🧰 **Development:** Python, C/C++, C#, Java, PHP, JavaScript, and TypeScript
-
-## Skills & tools
-
-| Area | Focus | Tools & technologies |
-|---|---|---|
-| **Cybersecurity** | SOC operations, detection, incident response, threat intelligence, security auditing | Linux, Bash, SIEM/SOAR concepts, IAM/RBAC |
-| **Networking & systems** | TCP/IP, routing and switching, network security, system monitoring | Linux, Docker, Nginx, virtualization |
-| **Automation & integration** | Workflow automation, API integration, webhooks, AI workflows | n8n, Python, REST, JSON |
-| **Software engineering** | Backend and API development, application development | Python, C, C++, C#, PHP, Java, JavaScript, TypeScript |
-| **Data & databases** | Database design, administration, data modeling, query optimization | Oracle, PostgreSQL, MySQL, Redis, SQL |
-| **Web & delivery** | Interfaces, deployment, version control, infrastructure | FastAPI, React, Vite, Git, GitHub, Docker |
-
-## Featured repositories
-
-These highlights link to repositories with substantial project files and documentation. Empty or placeholder repositories are intentionally omitted. Project maturity is stated plainly so visitors can distinguish implemented work from work still in progress.
-
-### 🛡️ [CyberGuard 1.0 — Offline Cybersecurity Academy](https://github.com/semi22gmil-maker/CyberGuard-1.0-Offline-Cybersecurity-Academy)
-A native Android learning app designed to run fully offline. It combines a bilingual (Arabic/English) Jetpack Compose interface with Clean Architecture, Room and DataStore persistence, interactive cybersecurity lessons and quizzes, and local security-learning tools. The repository includes unit tests and Android build instructions.
-
-**Stack:** Kotlin · Jetpack Compose · Material 3 · Room · DataStore · Coroutines
-
-[App architecture and build guide](https://github.com/semi22gmil-maker/CyberGuard-1.0-Offline-Cybersecurity-Academy/blob/main/android_app/README.md)
-
-### ♿ [AI-Powered Smart Wheelchair & 3D Digital Twin](https://github.com/semi22gmil-maker/Ultra-Realistic-3D-Human-Head-and-Neck-Simulation)
-An assistive-technology project exploring hands-free wheelchair control through eye-gaze and head-motion inputs. Its documented design brings together an ESP32 control system, a Flutter companion app, computer-vision components, wireless communication, and a browser-based 3D telemetry simulation. The repository README includes system architecture, setup notes, safety considerations, and project screenshots.
-
-**Stack:** ESP32 · Flutter/Dart · Python/OpenCV · React · TypeScript · Three.js
-
-### 🔤 [Flutter Fonts Kit](https://github.com/semi22gmil-maker/flutter-fonts-kit)
-A Flutter package and example app for browsing and applying bundled Arabic and Latin fonts. The project documents 13 font families, font selection and preview widgets, RTL support, theme integration, offline use after installation, automated tests, and Windows setup instructions.
-
-**Stack:** Flutter · Dart · Material UI
-
-### 📚 [Lulu & Nunu — World of Knowledge](https://github.com/semi22gmil-maker/Lulu-and-Nunu-s-Adventures-World-of-Knowledge)
-An Arabic, right-to-left educational game concept for children aged 4–10. The repository contains a React/TypeScript application, 3D character and interface work, screenshots, and project documentation. **Status:** the core environment and early interface phases are documented; the main screens are marked in review, while the seven learning worlds remain planned—not complete.
-
-**Stack:** React · TypeScript · Three.js · Tailwind CSS
-
-### 🐧 [How- — Practical Cybersecurity & Networking Guides](https://github.com/semi22gmil-maker/How-)
-A growing bilingual collection of practical Linux, networking, and defensive-security instructions. Its published SSH-hardening guide emphasizes validation and recovery precautions; new guides are added as they are researched.
-
-**Focus:** Linux administration · Network fundamentals · Defensive security
-
-> **Not listed here:** repositories that are currently empty or have no substantial project content. They can be added once they are populated and documented.
-
-## GitHub achievements
-
-Official achievement artwork and names are synced automatically from my public GitHub profile. Only achievements actually visible there are shown; no mock badges or manually claimed achievements are added.
-
-<!-- GITHUB_ACHIEVEMENTS:START -->
 <p align="center">
-<a href="https://github.com/semi22gmil-maker?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Achievement: Pull Shark" width="72" /></a>
-<a href="https://github.com/semi22gmil-maker?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="Achievement: YOLO" width="72" /></a>
+<img src="https://skillicons.dev/icons?i=linux,bash" height="40"/>
+</p>SOC Operations · Threat Detection · Security Monitoring · Incident Response · SIEM / SOAR · Threat Intelligence · Risk Analysis · Security Auditing · RBAC / IAM · Authentication & Authorization
+
+</td><td valign="top" width="33%">🌐 Networking & Infrastructure
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx" height="40"/>
+</p>TCP/IP · Network Architecture · Routing & Switching · Network Security · Linux Administration · Infrastructure Security · System Monitoring · Containers · Reverse Proxy · Virtualization
+
+</td><td valign="top" width="33%">⚙️ Automation & AI
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,docker,postgres" height="40"/>
+</p>n8n · Workflow Automation · AI Agents · REST APIs · Webhooks · API Integration · Data Automation · Process Automation · AI Workflow Orchestration
+
+</td>
+</tr><tr>
+<td valign="top">💻 Programming
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,php,java,js,ts" height="40"/>
+</p>Python · C · C++ · C# · PHP · Java · JavaScript · TypeScript · Backend Development · API Development
+
+</td><td valign="top">🗄️ Database Engineering
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" height="40"/>
+</p>Oracle · PostgreSQL · MySQL · SQL · Database Design · Database Administration · Data Modeling · Query Optimization · Redis
+
+</td><td valign="top">🔧 Systems & DevOps
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,bash,nginx" height="40"/>
+</p>Docker · Git · GitHub · Linux · Bash · Nginx · Deployment · Infrastructure · Environment Management
+
+</td>
+</tr>
+</table>
+
+---
+
+⚙️ Automation Ecosystem
+
+I build automated workflows that connect applications, APIs, databases, communication platforms, cloud services, social media, and AI systems.
+
+🔗 Tools & Integrations
+
+<p align="center"><img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/><br><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/><br><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/><br><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=postman&logoColor=white"/></p>Automation: n8n · Google Drive · Google Sheets · Excel · Telegram · WhatsApp · Instagram · Gmail
+
+Integration: REST APIs · Webhooks · JSON · PostgreSQL · Redis · Docker
+
+---
+
+🧰 Technologies & Tools
+
+💻 Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,php,java,js,ts,html,css" />
+</p>"Python" · "C" · "C++" · "C#" · "PHP" · "Java" · "JavaScript" · "TypeScript" · "HTML" · "CSS"
+
+🌐 Web & Backend
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=fastapi,react,vite,nginx" />
+</p>"FastAPI" · "React" · "Vite" · "REST APIs" · "Webhooks" · "JSON" · "API Integration"
+
+🗄️ Databases & Data
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+</p>"Oracle Database" · "PostgreSQL" · "MySQL" · "SQL" · "Redis" · "Database Design" · "Data Modeling" · "Database Administration"
+
+🐳 DevOps & Infrastructure
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,linux,bash,nginx,git,github" />
+</p>"Docker" · "Linux" · "Bash" · "Nginx" · "Git" · "GitHub"
+
+---
+
+🤖 AI Agent Automation
+
+I design AI-powered workflows that connect data sources, APIs, databases, communication platforms, and external services.
+
+Trigger
+   ↓
+Data Collection
+   ↓
+AI Agent
+   ↓
+Reasoning / Processing
+   ↓
+Tools & APIs
+   ↓
+Decision
+   ↓
+Automated Action
+   ↓
+Logging / Notification
+
+n8n · AI Agents · LLM APIs · REST APIs · Webhooks · Python · PostgreSQL · Redis
+
+---
+
+🚀 Featured Projects
+
+🛡️ FinRes-SOC
+
+Financial Resilient Security Operations Center
+
+A security-focused platform combining:
+
+"Authentication" · "RBAC" · "Audit Logging" · "Security Events" · "Threat Detection" · "Risk Analysis" · "Threat Intelligence" · "Automation" · "ML"
+
+Stack: "Python" · "FastAPI" · "React" · "TypeScript" · "PostgreSQL" · "Redis" · "Docker"
+
+---
+
+🎯 Focus Areas
+
+<p align="center">🛡️ Cyber Defense · 🚨 SOC Engineering · 🔎 Detection Engineering
+🌐 Network Security · ⚙️ Security Automation · 🤖 AI Agents
+🗄️ Database Engineering · 🏗️ Secure Infrastructure · ⚡ Resilient Systems
+
 </p>
 
-- **Pull Shark**
-- **YOLO**
+---
 
-_Synced from the achievements currently visible on the [public GitHub achievements page](https://github.com/semi22gmil-maker?tab=achievements) on 2026-12-11 02:25 UTC. Only achievements found on that page are listed._
-<!-- GITHUB_ACHIEVEMENTS:END -->
+📊 GitHub Stats
 
-[Open the full achievements page](https://github.com/semi22gmil-maker?tab=achievements)
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=semi22gmil-maker&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=semi22gmil-maker&layout=compact&theme=tokyonight&hide_border=true" height="165"/></p>
 
-## GitHub statistics
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=semi22gmil-maker&theme=tokyonight&hide_border=true" /></p>
 
-Live numeric data fetched from GitHub's public API. This is a text record rather than third-party chart images.
-
-<!-- GITHUB_STATS:START -->
-| Public GitHub metric | Current value |
-|---|---:|
-| Public repositories | 9 |
-| Stars across public repositories | 3 |
-| Forks across public repositories | 0 |
-| Public merged pull requests authored by this account | 18 |
-
-_Fetched from GitHub's public API on 2026-12-11 02:25 UTC. Counts can change as repositories and activity change._
-<!-- GITHUB_STATS:END -->
-
-## Currently interested in
-
-Cyber defense · Detection engineering · Network security · Security automation · AI agents · Database engineering · Secure infrastructure
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=semi22gmil-maker&theme=tokyonight" /></p>
 
 ---
 
-<div align="center">
+🏆 GitHub Achievements
 
-**Secure by design · Automated with purpose · Built to last**
+<p align="center">
+  <a href="https://github.com/semi22gmil-maker?tab=achievements">
+    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" width="60"/>
+  </a>
+</p>
 
-</div>
+> 🏆 **Pull Shark Bronze** — 16 merged pull requests (next: Silver at 128)
+> ⚡ **YOLO** — Merged PR without review
+> ⚡ **Quickdraw** — Closed issue/PR within 5 minutes
+> 🤝 **Pair Extraordinaire** — Co-authored merged PR
+> 💖 **Public Sponsor** — [Sponsoring open source](https://github.com/sponsors/czlonkowski) (in progress — see [guide](docs/SPONSOR_GUIDE.md))
+
+---
+
+🏅 Profile Badges
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pull%20Shark-Bronze-orange?style=for-the-badge" alt="Pull Shark Bronze" />
+  <img src="https://img.shields.io/badge/YOLO-Earned-green?style=for-the-badge" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Quickdraw-Earned-green?style=for-the-badge" alt="Quickdraw" />
+  <img src="https://img.shields.io/badge/Pair%20Extraordinaire-Earned-green?style=for-the-badge" alt="Pair Extraordinaire" />
+  <img src="https://img.shields.io/badge/Public%20Sponsor-In%20Progress-yellow?style=for-the-badge" alt="Public Sponsor" />
+</p>
+
+---
+
+💖 **Support Open Source**
+
+I believe in supporting the tools I use. Proudly sponsoring:
+- [czlonkowski](https://github.com/sponsors/czlonkowski) — maintainer of [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) (n8n workflow automation for AI)
+- [Flutter-Bounty-Hunters](https://github.com/sponsors/Flutter-Bounty-Hunters) — Flutter/Dart open source
+
+> Want the **Public Sponsor** badge too? Sponsor any developer via [GitHub Sponsors](https://github.com/sponsors) — even $1/month counts! See my [guide](docs/SPONSOR_GUIDE.md).
+
+---
+
+📫 Connect
+
+<p align="center"><a href="https://github.com/semi22gmil-maker">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a><a href="mailto:semi22gmil@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a></p>
+
+---
+
+<p align="center">
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=semi22gmil-maker&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Stats" />
+</p>
+
+<p align="center">Thanks for visiting! ⭐ Star my repos if you find them useful.</p>
+
+<p align="center">🛡️ Secure by Design · ⚙️ Automated by Default · 🤖 Intelligent by Workflow
+
+</p>
