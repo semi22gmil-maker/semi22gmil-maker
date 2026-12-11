@@ -184,6 +184,17 @@ Stack: "Python" · "FastAPI" · "React" · "TypeScript" · "PostgreSQL" · "Redi
 
 ---
 
+🏅 Profile Badges
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pull%20Shark-Default-blue?style=for-the-badge" alt="Pull Shark" />
+  <img src="https://img.shields.io/badge/YOLO-Earned-green?style=for-the-badge" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Quickdraw-Earned-green?style=for-the-badge" alt="Quickdraw" />
+  <img src="https://img.shields.io/badge/Pair%20Extraordinaire-Earned-green?style=for-the-badge" alt="Pair Extraordinaire" />
+</p>
+
+---
+
 📫 Connect
 
 <p align="center"><a href="https://github.com/semi22gmil-maker">
