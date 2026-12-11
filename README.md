@@ -136,17 +136,44 @@ n8n · AI Agents · LLM APIs · REST APIs · Webhooks · Python · PostgreSQL ·
 
 ---
 
-🚀 Featured Projects
+🚀 Featured Repositories
 
-🛡️ FinRes-SOC
+Selected repositories with source code, documentation, or runnable project materials. Empty and placeholder repositories are not included.
 
-Financial Resilient Security Operations Center
+### ♿ [Smart Wheelchair: Eye-Gaze, Head-Motion & 3D Digital Twin](https://github.com/semi22gmil-maker/Ultra-Realistic-3D-Human-Head-and-Neck-Simulation)
+An assistive-technology project exploring hands-free electric-wheelchair control. The documented system combines eye-gaze tracking and head-pose input with an ESP32 controller, wireless commands, a Flutter interface, and a browser-based 3D telemetry simulator. Its README includes the system architecture, hardware wiring, command protocol, setup guidance, screenshots, and layered safety mechanisms such as emergency stop and signal-loss timeout.
 
-A security-focused platform combining:
+**Technologies:** ESP32 · Flutter/Dart · Python/OpenCV · React · TypeScript · Three.js · Wi-Fi/BLE
 
-"Authentication" · "RBAC" · "Audit Logging" · "Security Events" · "Threat Detection" · "Risk Analysis" · "Threat Intelligence" · "Automation" · "ML"
+[Explore architecture, wiring, safety design, screenshots, and setup](https://github.com/semi22gmil-maker/Ultra-Realistic-3D-Human-Head-and-Neck-Simulation#readme)
 
-Stack: "Python" · "FastAPI" · "React" · "TypeScript" · "PostgreSQL" · "Redis" · "Docker"
+### 🔤 [Flutter Fonts Kit](https://github.com/semi22gmil-maker/flutter-fonts-kit)
+A reusable Flutter package and example app for selecting and applying Arabic and Latin typefaces. It bundles 13 font families (56 weights), supports offline use after installation, and includes live font previews, search and language filters, RTL layouts, theme integration, and text scaling. The project documents licenses, Windows setup, automated tests, and CI checks.
+
+**Technologies:** Flutter · Dart · Material UI · GitHub Actions
+
+[Package documentation, screenshots, and Windows setup guide](https://github.com/semi22gmil-maker/flutter-fonts-kit#readme)
+
+### 🛡️ [CyberGuard 1.0 — Offline Cybersecurity Academy](https://github.com/semi22gmil-maker/CyberGuard-1.0-Offline-Cybersecurity-Academy)
+A native Android learning app built around cybersecurity lessons, quizzes, and local security tools. The app is designed for offline operation, with no remote APIs or telemetry; it uses a bilingual Arabic/English Jetpack Compose UI, Clean Architecture, Room for local relational data, and DataStore for preferences. The repository includes Android build instructions and unit tests.
+
+**Technologies:** Kotlin · Jetpack Compose · Material 3 · Room · DataStore · Coroutines
+
+[Android architecture, requirements, build, install, and test instructions](https://github.com/semi22gmil-maker/CyberGuard-1.0-Offline-Cybersecurity-Academy/blob/main/android_app/README.md)
+
+### 📚 [Lulu & Nunu — World of Knowledge](https://github.com/semi22gmil-maker/Lulu-and-Nunu-s-Adventures-World-of-Knowledge)
+An Arabic, right-to-left educational game for children aged 4–10, built around two characters and seven planned learning worlds covering Arabic, maths, animals, science, puzzles, English, and art. The repository includes the React/TypeScript app, 3D character work, screenshots, a parent dashboard, and project documentation. **Status:** early environment and interface work is present; the main screens are documented as under review, and the seven worlds are still planned.
+
+**Technologies:** React · TypeScript · Three.js · Tailwind CSS · PWA
+
+[Project overview, current status, screenshots, and roadmap](https://github.com/semi22gmil-maker/Lulu-and-Nunu-s-Adventures-World-of-Knowledge#readme)
+
+### 🐧 [How- — Practical Cybersecurity & Networking Guides](https://github.com/semi22gmil-maker/How-)
+A growing bilingual knowledge base for Linux administration, networking, and defensive security. Its published SSH-hardening guide explains careful configuration, validation, backup and lockout-prevention steps, with reminders to use the guidance only on systems you own or are authorized to administer.
+
+**Topics:** Linux · OpenSSH · Network security · Defensive administration
+
+[Read the SSH hardening guide](https://github.com/semi22gmil-maker/How-/blob/main/guides/linux/secure-ssh.md)
 
 ---
 
@@ -172,39 +199,20 @@ Stack: "Python" · "FastAPI" · "React" · "TypeScript" · "PostgreSQL" · "Redi
 
 🏆 GitHub Achievements
 
+These are the achievements currently visible on my [GitHub achievements page](https://github.com/semi22gmil-maker?tab=achievements):
+
 <p align="center">
-  <a href="https://github.com/semi22gmil-maker?tab=achievements">
-    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" width="60"/>
+  <a href="https://github.com/semi22gmil-maker?achievement=yolo&tab=achievements">
+    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO achievement" width="64"/>
+  </a>
+  <a href="https://github.com/semi22gmil-maker?achievement=pull-shark&tab=achievements">
+    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark achievement" width="64"/>
   </a>
 </p>
 
-> 🏆 **Pull Shark Bronze** — 16 merged pull requests (next: Silver at 128)
-> ⚡ **YOLO** — Merged PR without review
-> ⚡ **Quickdraw** — Closed issue/PR within 5 minutes
-> 🤝 **Pair Extraordinaire** — Co-authored merged PR
-> 💖 **Public Sponsor** — [Sponsoring open source](https://github.com/sponsors/czlonkowski) (in progress — see [guide](docs/SPONSOR_GUIDE.md))
+**YOLO** · **Pull Shark (Default)**
 
----
-
-🏅 Profile Badges
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pull%20Shark-Bronze-orange?style=for-the-badge" alt="Pull Shark Bronze" />
-  <img src="https://img.shields.io/badge/YOLO-Earned-green?style=for-the-badge" alt="YOLO" />
-  <img src="https://img.shields.io/badge/Quickdraw-Earned-green?style=for-the-badge" alt="Quickdraw" />
-  <img src="https://img.shields.io/badge/Pair%20Extraordinaire-Earned-green?style=for-the-badge" alt="Pair Extraordinaire" />
-  <img src="https://img.shields.io/badge/Public%20Sponsor-In%20Progress-yellow?style=for-the-badge" alt="Public Sponsor" />
-</p>
-
----
-
-💖 **Support Open Source**
-
-I believe in supporting the tools I use. Proudly sponsoring:
-- [czlonkowski](https://github.com/sponsors/czlonkowski) — maintainer of [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) (n8n workflow automation for AI)
-- [Flutter-Bounty-Hunters](https://github.com/sponsors/Flutter-Bounty-Hunters) — Flutter/Dart open source
-
-> Want the **Public Sponsor** badge too? Sponsor any developer via [GitHub Sponsors](https://github.com/sponsors) — even $1/month counts! See my [guide](docs/SPONSOR_GUIDE.md).
+> This section reflects the badges currently shown on GitHub; it does not claim achievements that are not visible there.
 
 ---
 
