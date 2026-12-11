@@ -50,7 +50,9 @@ I build secure, automated, and resilient systems across Cybersecurity, Networkin
 
 </td>
 </tr>
-</table>---
+</table>
+
+---
 
 ⚙️ Automation Ecosystem
 
@@ -132,7 +134,7 @@ n8n · AI Agents · LLM APIs · REST APIs · Webhooks · Python · PostgreSQL ·
 
 ---
 
-🚀 Featured Project
+🚀 Featured Projects
 
 🛡️ FinRes-SOC
 
@@ -152,21 +154,43 @@ Stack: "Python" · "FastAPI" · "React" · "TypeScript" · "PostgreSQL" · "Redi
 🌐 Network Security · ⚙️ Security Automation · 🤖 AI Agents
 🗄️ Database Engineering · 🏗️ Secure Infrastructure · ⚡ Resilient Systems
 
-</p>---
+</p>
 
-📊 GitHub
+---
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/></p>---
+📊 GitHub Stats
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=semi22gmil-maker&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=semi22gmil-maker&layout=compact&theme=tokyonight&hide_border=true" height="165"/></p>
+
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=semi22gmil-maker&theme=tokyonight&hide_border=true" /></p>
+
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=semi22gmil-maker&theme=tokyonight" /></p>
+
+---
+
+🏆 GitHub Achievements
+
+<p align="center">
+  <a href="https://github.com/semi22gmil-maker?tab=achievements">
+    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" width="60"/>
+  </a>
+</p>
+
+> 🏆 **Pull Shark** — Merged pull requests (Default tier, working toward Bronze at 16 merged PRs)
+> ⚡ **YOLO** — Merged PR without review
+> ⚡ **Quickdraw** — Closed issue/PR within 5 minutes
+
+---
 
 📫 Connect
 
-<p align="center"><a href="https://github.com/YOUR_USERNAME">
+<p align="center"><a href="https://github.com/semi22gmil-maker">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><a href="YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a><a href="mailto:YOUR_EMAIL">
+</a><a href="mailto:semi22gmil@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a></p>---
+</a></p>
+
+---
 
 <p align="center">🛡️ Secure by Design · ⚙️ Automated by Default · 🤖 Intelligent by Workflow
 
